@@ -1,0 +1,14 @@
+/* Note Page Styles */
+.note-pages {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.note-pages .compose-container {
+  margin-bottom: 30px;
+}
+
+.note-pages .note-grid {
+  width: 100%;
+}

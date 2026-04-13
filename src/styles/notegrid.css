@@ -1,0 +1,64 @@
+/* Note Grid Styles */
+.note-grid {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pinned-section,
+.unpinned-section {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #80868b;
+  margin: 0 0 16px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.notes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  color: #9aa0a6;
+  font-size: 18px;
+}
+
+@media (max-width: 1024px) {
+  .notes-container {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .notes-container {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+  }
+
+  .section-title {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .notes-container {
+    grid-template-columns: 1fr;
+  }
+
+  .empty-state {
+    font-size: 16px;
+    min-height: 250px;
+  }
+}

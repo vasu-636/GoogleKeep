@@ -1,0 +1,104 @@
+/* Checklist Styles */
+.checklist {
+  width: 100%;
+  padding: 0 16px;
+}
+
+.checklist-items {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px 0;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.checklist-item.completed span {
+  text-decoration: line-through;
+  color: #9aa0a6;
+}
+
+.checkbox-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5f6368;
+  transition: color 0.2s;
+}
+
+.checkbox-btn:hover {
+  color: #202124;
+}
+
+.checkbox-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+.checklist-item span {
+  flex: 1;
+  cursor: pointer;
+  color: #202124;
+  word-break: break-word;
+}
+
+.checklist-item input[type='text'] {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #202124;
+  font-size: 14px;
+  padding: 0;
+}
+
+.delete-item-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #9aa0a6;
+  font-size: 18px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.delete-item-btn:hover {
+  color: #d33b27;
+}
+
+.add-item-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #202124;
+  font-size: 14px;
+  padding: 8px 0;
+  border-top: 1px solid #f1f3f4;
+}
+
+.add-item-input::placeholder {
+  color: #9aa0a6;
+}
+
+@media (max-width: 768px) {
+  .checklist {
+    padding: 0;
+  }
+
+  .checklist-item {
+    padding: 12px 0;
+  }
+}
